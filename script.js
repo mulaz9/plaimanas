@@ -8,3 +8,19 @@ videos.forEach(video => {
         this.pause()
     })
 })
+
+gsap.registerPlugin(ScrollTrigger);
+
+ScrollTrigger.create({
+	trigger: '.image',
+	start: 'top top',
+	end: 'bottom+=70 center',
+    pin: '.image-text',
+});
+
+ScrollTrigger.create({
+	trigger: '.video',
+	start: 'top top',
+	end: 'bottom+=10 center',
+    pin: '.video-text',
+});

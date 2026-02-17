@@ -6,6 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Document</title>
   <link rel="stylesheet" href="style.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
   <script defer src="script.js"></script>
 </head>
 
@@ -66,7 +68,7 @@
     </section>
     <section id="new" class="section">
       <div class="container">
-        <div class="image">
+        <div class="image scroll-trigger">
           <h2 class="image-text text-uppercase">New</h2>
           <img class="img-fit" src="/img/img_1.jpg" alt="" width="566" height="572" />
         </div>
@@ -82,8 +84,8 @@
     </section>
     <section id="bestseller" class="section">
       <div class="container">
-        <div class="video">
-          <h2 class="image-text text-uppercase">Bestseller</h2>
+        <div class="video scroll-trigger">
+          <h2 class="image-text video-text text-uppercase">Bestseller</h2>
           <div class="video-wrapper">
             <video class="img-fit" width="1200" height="759" loop muted>
               <source src="/video/bestseller.mp4" type="video/mp4" />
